@@ -1,4 +1,4 @@
-# # # Questio 1
+# # # Question 1
 # # Ask the user to enter their choice
 def add(a, b):
     return(a + b)
@@ -42,15 +42,15 @@ while True:
     user_input = input("Enter a number (or type 'exit' to quit): ")
     if user_input == "exit":
         print("Goodbye!")
-        break    # break out of loop
-    
-    num = int(user_input)   # convert to integer
-    
-    if num % 2 == 0:
-        print("The number is even")
-        print("The number is odd")
-
-
+        break  # break out of loop
+    try:
+        num = int(user_input)   # convert to integer
+        if num % 2 == 0:
+            print("The number is even")
+        else:
+            print("The number is odd")
+    except ValueError:
+        print("Invalid input. Please enter a valid number or 'exit'.")
 
 
 
